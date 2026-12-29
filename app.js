@@ -4,7 +4,10 @@ const products = [
   { id: "sunday-throw", name: "Sunday Woven Throw", category: "textiles", categoryLabel: "TEXTILES · ORGANIC COTTON", detail: "Moss stripe · One size", price: 96, art: "image-throw" },
   { id: "terra-bowl", name: "Terra Serving Bowl", category: "objects", categoryLabel: "OBJECTS · HANDMADE", detail: "Chalk · One size", price: 42, art: "image-bowl" },
   { id: "dune-candle", name: "Dune Candle Holder", category: "objects", categoryLabel: "OBJECTS · HAND-FINISHED", detail: "Warm clay · Set of 2", price: 38, art: "image-candle" },
-  { id: "arc-lamp", name: "Arc Reading Light", category: "lighting", categoryLabel: "LIGHTING · THOUGHTFULLY MADE", detail: "Olive · One size", price: 156, art: "image-arc" }
+  { id: "arc-lamp", name: "Arc Reading Light", category: "lighting", categoryLabel: "LIGHTING · THOUGHTFULLY MADE", detail: "Olive · One size", price: 156, art: "image-arc" },
+  { id: "hearth-check-shirt", name: "Hearth Check Shirt", category: "apparel", categoryLabel: "APPAREL · ORGANIC COTTON", detail: "Rust check · Relaxed fit", price: 84, art: "image-shirt-rust" },
+  { id: "meadow-check-shirt", name: "Meadow Check Shirt", category: "apparel", categoryLabel: "APPAREL · ORGANIC COTTON", detail: "Moss check · Relaxed fit", price: 84, art: "image-shirt-moss" },
+  { id: "harbor-check-shirt", name: "Harbor Check Shirt", category: "apparel", categoryLabel: "APPAREL · ORGANIC COTTON", detail: "Indigo check · Relaxed fit", price: 88, art: "image-shirt-blue" }
 ];
 
 const storageKey = "form-and-field-cart";

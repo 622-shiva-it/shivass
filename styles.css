@@ -88,6 +88,11 @@ h1 { margin: 0; font: 500 42px/1.1 var(--serif); letter-spacing: -.7px; }
 .image-arc { background: #e7e5dc; }
 .image-arc::before { content: ""; position: absolute; left: 34px; top: 25px; width: 58px; height: 40px; border-radius: 50% 50% 7px 7px; background: linear-gradient(120deg, #f8f2e7, #d4c8b3); box-shadow: 0 8px 16px #c6b99f66; }
 .image-arc::after { content: ""; position: absolute; left: 64px; top: 61px; width: 4px; height: 48px; background: #67735f; box-shadow: -16px 42px 0 4px #77816c; }
+.image-shirt-rust { --shirt-base: #b8785c; --shirt-check: #f0dcc4; --shirt-accent: #704a3b; background: #e9e2d7; }
+.image-shirt-moss { --shirt-base: #77846b; --shirt-check: #e4e6d6; --shirt-accent: #465744; background: #e5e9df; }
+.image-shirt-blue { --shirt-base: #60798b; --shirt-check: #e2e8e8; --shirt-accent: #3e5264; background: #e2e8e9; }
+.image-shirt-rust::before, .image-shirt-moss::before, .image-shirt-blue::before { content: ""; position: absolute; left: 21px; top: 18px; width: 86px; height: 94px; clip-path: polygon(0 10%, 27% 0, 40% 14%, 60% 14%, 73% 0, 100% 10%, 84% 45%, 76% 41%, 76% 100%, 24% 100%, 24% 41%, 16% 45%); background-color: var(--shirt-base); background-image: repeating-linear-gradient(90deg, transparent 0 13px, var(--shirt-check) 13px 17px, transparent 17px 30px), repeating-linear-gradient(0deg, transparent 0 13px, var(--shirt-check) 13px 17px, transparent 17px 30px), repeating-linear-gradient(90deg, transparent 0 29px, var(--shirt-accent) 29px 32px); filter: drop-shadow(2px 5px 5px #37403633); }
+.image-shirt-rust::after, .image-shirt-moss::after, .image-shirt-blue::after { content: ""; position: absolute; left: 62px; top: 32px; width: 4px; height: 75px; background: linear-gradient(90deg, #f0e6d5 0 1px, transparent 1px 3px, #f0e6d5 3px); }
 .product-category { margin: 0 0 8px; font-size: 8px; letter-spacing: 1px; }
 .product-info h2 { margin: 0 0 5px; font: 500 17px var(--serif); }
 .product-detail { margin: 0; color: #858b83; font-size: 11px; }
@@ -233,6 +238,9 @@ h1 { margin: 0; font: 500 42px/1.1 var(--serif); letter-spacing: -.7px; }
 .store-product-visual.image-lamp, .store-product-visual.image-arc { background: #e7e5dc; }
 .store-product-visual.image-throw, .store-product-visual.image-bowl { background: #e5e9df; }
 .store-product-visual.image-candle { background: #eee5db; }
+.store-product-visual.image-shirt-rust { background: #e9e2d7; }
+.store-product-visual.image-shirt-moss { background: #e5e9df; }
+.store-product-visual.image-shirt-blue { background: #e2e8e9; }
 .store-product-visual > .product-image { position: absolute; top: 50%; left: 50%; width: 128px; height: 128px; background: transparent; transform: translate(-50%, -50%) scale(1.65); }
 .store-product-visual > .product-image { background: transparent; }
 .store-product-info { padding: 17px 2px 0; }
