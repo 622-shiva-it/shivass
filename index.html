@@ -12,27 +12,27 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="wordmark" href="#" aria-label="Form and Field home">form<span>&</span>field</a>
+    <a class="wordmark" href="store.html" aria-label="Form and Field home">form<span>&</span>field</a>
     <nav class="main-nav" aria-label="Main navigation">
-      <a href="#">Shop</a>
-      <a href="#">Our story</a>
-      <a href="#">Journal</a>
+      <a href="store.html">Shop</a>
+      <a href="store.html#our-story">Our story</a>
+      <a href="store.html#journal">Journal</a>
     </nav>
-    <a class="bag-link" href="#" aria-label="Shopping bag, 3 items">
+    <a class="bag-link" href="index.html" aria-label="Shopping bag">
       <span class="bag-icon" aria-hidden="true">▱</span>
       <span>Bag</span>
-      <span class="bag-count">3</span>
+      <span class="bag-count">0</span>
     </a>
   </header>
 
   <main class="page">
-    <div class="breadcrumb"><a href="#">Home</a><span>/</span><span>Your bag</span></div>
+    <div class="breadcrumb"><a href="store.html">Shop</a><span>/</span><span>Your bag</span></div>
     <section class="intro">
       <div>
         <p class="eyebrow">GOOD CHOICES, COMING YOUR WAY</p>
-        <h1>Your bag<span class="item-total"> (3)</span></h1>
+        <h1>Your bag<span class="item-total" id="bag-item-total"> (0)</span></h1>
       </div>
-      <a class="continue-link" href="#">← Continue shopping</a>
+      <a class="continue-link" href="store.html">← Continue shopping</a>
     </section>
 
     <div class="checkout-progress" aria-label="Checkout progress: Bag, Delivery, Payment">
@@ -45,67 +45,32 @@
 
     <div class="cart-layout">
       <section class="cart-items" aria-label="Items in your bag">
-        <div class="items-heading"><span>PRODUCT</span><span>QUANTITY</span><span>PRICE</span></div>
+        <div class="items-heading" id="items-heading"><span>PRODUCT</span><span>QUANTITY</span><span>PRICE</span></div>
+        <div id="cart-products" aria-live="polite"></div>
+        <div class="empty-cart" id="empty-cart" hidden>
+          <div class="empty-cart-icon" aria-hidden="true">▱</div>
+          <h2>Your bag is taking a little breather.</h2>
+          <p>Find something lovely for your space.</p>
+          <a class="checkout-button empty-shop-button" href="store.html">Explore the collection <span aria-hidden="true">→</span></a>
+        </div>
 
-        <article class="cart-item">
-          <div class="product-image image-vase" role="img" aria-label="Sculptural ceramic vase"></div>
-          <div class="product-info">
-            <p class="product-category">OBJECTS · HANDMADE</p>
-            <h2>Forma Ceramic Vase</h2>
-            <p class="product-detail">Sand · Medium</p>
-            <a class="remove-link" href="#">Remove</a>
-          </div>
-          <div class="quantity-control" aria-label="Quantity: 1">
-            <button type="button" aria-label="Decrease quantity">−</button><span>1</span><button type="button" aria-label="Increase quantity">+</button>
-          </div>
-          <p class="item-price">$68.00</p>
-        </article>
-
-        <article class="cart-item">
-          <div class="product-image image-lamp" role="img" aria-label="Warm glow table lamp"></div>
-          <div class="product-info">
-            <p class="product-category">LIGHTING · NATURAL MATERIALS</p>
-            <h2>Sol Table Lamp</h2>
-            <p class="product-detail">Oat · One size</p>
-            <a class="remove-link" href="#">Remove</a>
-          </div>
-          <div class="quantity-control" aria-label="Quantity: 1">
-            <button type="button" aria-label="Decrease quantity">−</button><span>1</span><button type="button" aria-label="Increase quantity">+</button>
-          </div>
-          <p class="item-price">$124.00</p>
-        </article>
-
-        <article class="cart-item">
-          <div class="product-image image-throw" role="img" aria-label="Soft woven cotton throw"></div>
-          <div class="product-info">
-            <p class="product-category">TEXTILES · ORGANIC COTTON</p>
-            <h2>Sunday Woven Throw</h2>
-            <p class="product-detail">Moss stripe · One size</p>
-            <a class="remove-link" href="#">Remove</a>
-          </div>
-          <div class="quantity-control" aria-label="Quantity: 1">
-            <button type="button" aria-label="Decrease quantity">−</button><span>1</span><button type="button" aria-label="Increase quantity">+</button>
-          </div>
-          <p class="item-price">$96.00</p>
-        </article>
-
-        <div class="shipping-note">
+        <div class="shipping-note" id="shipping-note" hidden>
           <span class="shipping-icon" aria-hidden="true">✳</span>
-          <p><strong>You’ve unlocked complimentary shipping.</strong><br>Thoughtful things, delivered on us.</p>
+          <p><strong id="shipping-message"></strong><br><span id="shipping-detail"></span></p>
         </div>
       </section>
 
       <aside class="order-summary" aria-label="Order summary">
         <h2>Order summary</h2>
-        <div class="summary-row"><span>Subtotal</span><span>$288.00</span></div>
-        <div class="summary-row"><span>Shipping</span><span class="free-shipping">Complimentary</span></div>
+        <div class="summary-row"><span>Subtotal</span><span id="cart-subtotal">$0.00</span></div>
+        <div class="summary-row"><span>Shipping</span><span class="free-shipping" id="cart-shipping">—</span></div>
         <div class="summary-row"><span>Taxes</span><span>Calculated at checkout</span></div>
         <form class="promo-form">
           <label for="promo-code">Have a discount code?</label>
           <div class="promo-input"><input id="promo-code" type="text" placeholder="Enter code"><button type="button">Apply</button></div>
         </form>
-        <div class="summary-total"><span>Total</span><span>$288.00 <small>USD</small></span></div>
-        <button class="checkout-button" type="button">Continue to delivery <span aria-hidden="true">→</span></button>
+        <div class="summary-total"><span>Total</span><span id="cart-total">$0.00 <small>USD</small></span></div>
+        <button class="checkout-button" id="checkout-button" type="button" disabled>Continue to delivery <span aria-hidden="true">→</span></button>
         <div class="secure-note"><span aria-hidden="true">⌑</span> Secure checkout · Easy 30-day returns</div>
         <div class="payment-methods" aria-label="Accepted payment methods"><span>VISA</span><span>mastercard</span><span>AMEX</span><span>PayPal</span></div>
       </aside>
@@ -119,5 +84,6 @@
   </main>
 
   <footer class="site-footer"><span>FORM & FIELD</span><span>Objects for slower living.</span><span>© 2025 Form & Field</span></footer>
+  <script src="app.js" defer></script>
 </body>
 </html>
