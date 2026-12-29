@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f7f4">
+  <title>Your Bag — Form & Field</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="Form and Field home">form<span>&</span>field</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#">Shop</a>
+      <a href="#">Our story</a>
+      <a href="#">Journal</a>
+    </nav>
+    <a class="bag-link" href="#" aria-label="Shopping bag, 3 items">
+      <span class="bag-icon" aria-hidden="true">▱</span>
+      <span>Bag</span>
+      <span class="bag-count">3</span>
+    </a>
+  </header>
+
+  <main class="page">
+    <div class="breadcrumb"><a href="#">Home</a><span>/</span><span>Your bag</span></div>
+    <section class="intro">
+      <div>
+        <p class="eyebrow">GOOD CHOICES, COMING YOUR WAY</p>
+        <h1>Your bag<span class="item-total"> (3)</span></h1>
+      </div>
+      <a class="continue-link" href="#">← Continue shopping</a>
+    </section>
+
+    <div class="checkout-progress" aria-label="Checkout progress: Bag, Delivery, Payment">
+      <div class="progress-step is-current"><span class="step-number">1</span><span>Bag</span></div>
+      <span class="progress-line"></span>
+      <div class="progress-step"><span class="step-number">2</span><span>Delivery</span></div>
+      <span class="progress-line"></span>
+      <div class="progress-step"><span class="step-number">3</span><span>Payment</span></div>
+    </div>
+
+    <div class="cart-layout">
+      <section class="cart-items" aria-label="Items in your bag">
+        <div class="items-heading"><span>PRODUCT</span><span>QUANTITY</span><span>PRICE</span></div>
+
+        <article class="cart-item">
+          <div class="product-image image-vase" role="img" aria-label="Sculptural ceramic vase"></div>
+          <div class="product-info">
+            <p class="product-category">OBJECTS · HANDMADE</p>
+            <h2>Forma Ceramic Vase</h2>
+            <p class="product-detail">Sand · Medium</p>
+            <a class="remove-link" href="#">Remove</a>
+          </div>
+          <div class="quantity-control" aria-label="Quantity: 1">
+            <button type="button" aria-label="Decrease quantity">−</button><span>1</span><button type="button" aria-label="Increase quantity">+</button>
+          </div>
+          <p class="item-price">$68.00</p>
+        </article>
+
+        <article class="cart-item">
+          <div class="product-image image-lamp" role="img" aria-label="Warm glow table lamp"></div>
+          <div class="product-info">
+            <p class="product-category">LIGHTING · NATURAL MATERIALS</p>
+            <h2>Sol Table Lamp</h2>
+            <p class="product-detail">Oat · One size</p>
+            <a class="remove-link" href="#">Remove</a>
+          </div>
+          <div class="quantity-control" aria-label="Quantity: 1">
+            <button type="button" aria-label="Decrease quantity">−</button><span>1</span><button type="button" aria-label="Increase quantity">+</button>
+          </div>
+          <p class="item-price">$124.00</p>
+        </article>
+
+        <article class="cart-item">
+          <div class="product-image image-throw" role="img" aria-label="Soft woven cotton throw"></div>
+          <div class="product-info">
+            <p class="product-category">TEXTILES · ORGANIC COTTON</p>
+            <h2>Sunday Woven Throw</h2>
+            <p class="product-detail">Moss stripe · One size</p>
+            <a class="remove-link" href="#">Remove</a>
+          </div>
+          <div class="quantity-control" aria-label="Quantity: 1">
+            <button type="button" aria-label="Decrease quantity">−</button><span>1</span><button type="button" aria-label="Increase quantity">+</button>
+          </div>
+          <p class="item-price">$96.00</p>
+        </article>
+
+        <div class="shipping-note">
+          <span class="shipping-icon" aria-hidden="true">✳</span>
+          <p><strong>You’ve unlocked complimentary shipping.</strong><br>Thoughtful things, delivered on us.</p>
+        </div>
+      </section>
+
+      <aside class="order-summary" aria-label="Order summary">
+        <h2>Order summary</h2>
+        <div class="summary-row"><span>Subtotal</span><span>$288.00</span></div>
+        <div class="summary-row"><span>Shipping</span><span class="free-shipping">Complimentary</span></div>
+        <div class="summary-row"><span>Taxes</span><span>Calculated at checkout</span></div>
+        <form class="promo-form">
+          <label for="promo-code">Have a discount code?</label>
+          <div class="promo-input"><input id="promo-code" type="text" placeholder="Enter code"><button type="button">Apply</button></div>
+        </form>
+        <div class="summary-total"><span>Total</span><span>$288.00 <small>USD</small></span></div>
+        <button class="checkout-button" type="button">Continue to delivery <span aria-hidden="true">→</span></button>
+        <div class="secure-note"><span aria-hidden="true">⌑</span> Secure checkout · Easy 30-day returns</div>
+        <div class="payment-methods" aria-label="Accepted payment methods"><span>VISA</span><span>mastercard</span><span>AMEX</span><span>PayPal</span></div>
+      </aside>
+    </div>
+
+    <section class="reassurance" aria-label="Shopping benefits">
+      <div><span class="reassurance-icon" aria-hidden="true">↗</span><span><strong>Made to last</strong><small>Considered materials, always.</small></span></div>
+      <div><span class="reassurance-icon" aria-hidden="true">♡</span><span><strong>Here to help</strong><small>Real people, thoughtful answers.</small></span></div>
+      <div><span class="reassurance-icon" aria-hidden="true">♧</span><span><strong>Better by nature</strong><small>Small steps, lighter footprint.</small></span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>FORM & FIELD</span><span>Objects for slower living.</span><span>© 2025 Form & Field</span></footer>
+</body>
+</html>
